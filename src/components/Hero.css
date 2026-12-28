@@ -1,0 +1,58 @@
+/* Hero section — 3D title stage on bright ocean green */
+
+.hero {
+  position: relative;
+  height: 100svh;
+  min-height: 620px;
+  overflow: hidden;
+  isolation: isolate;
+  border-bottom: 1px solid var(--line);
+  background:
+    linear-gradient(180deg, var(--ocean-light) 0%, var(--ocean-green) 48%, var(--ocean-blue) 130%);
+}
+
+/* Quiet drafting grid behind the 3D title */
+.hero__grid {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    linear-gradient(rgba(5, 13, 12, 0.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(5, 13, 12, 0.09) 1px, transparent 1px);
+  background-size: 96px 96px;
+  background-position: center;
+  -webkit-mask-image: radial-gradient(ellipse 72% 64% at 50% 48%, #000 15%, transparent 80%);
+  mask-image: radial-gradient(ellipse 72% 64% at 50% 48%, #000 15%, transparent 80%);
+}
+
+.hero__stage {
+  position: absolute;
+  inset: 0;
+}
+
+.hero__stage canvas {
+  display: block;
+  touch-action: none;
+}
+
+.hero__scroll {
+  position: absolute;
+  left: 50%;
+  bottom: clamp(18px, 4vh, 34px);
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  color: var(--text);
+  pointer-events: none;
+}
+
+.hero__scroll i {
+  width: 1px;
+  height: 26px;
+  background: var(--text);
+}

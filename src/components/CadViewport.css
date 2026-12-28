@@ -1,0 +1,105 @@
+/* Fixed, non-customisable white CAD viewport */
+
+.cad-viewport {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  min-height: 300px;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: #ffffff;
+  color: #050d0c;
+  border: 2px solid #050d0c;
+  box-shadow: 0 22px 44px -28px rgba(3, 25, 22, 0.85);
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.cad-viewport--large {
+  aspect-ratio: 16 / 9;
+  min-height: 320px;
+}
+
+.cad-viewport__canvas {
+  display: block;
+}
+
+.cad-viewport__canvas canvas {
+  cursor: grab;
+}
+
+.cad-viewport__canvas canvas:active {
+  cursor: grabbing;
+}
+
+/* -------------------------------------------------------- Overlay HUD ------ */
+
+.cad-viewport__hud {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  font-family: var(--font-body);
+}
+
+.cad-viewport__top {
+  display: flex;
+  justify-content: flex-end;
+  padding: 14px 16px;
+}
+
+.cad-viewport__btn {
+  appearance: none;
+  cursor: pointer;
+  pointer-events: auto;
+  padding: 8px 14px;
+  border-radius: 4px;
+  border: 1.5px solid #050d0c;
+  background: #ffffff;
+  color: #050d0c;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  transition:
+    background 0.15s ease,
+    color 0.15s ease;
+}
+
+.cad-viewport__btn:hover {
+  background: #050d0c;
+  color: #ffffff;
+}
+
+.cad-viewport__btn:focus-visible {
+  outline: 2px solid #0e7f97;
+  outline-offset: 2px;
+}
+
+/* ------------------------------------------------- Bottom hint ------------- */
+
+.cad-viewport__hint {
+  position: absolute;
+  left: 16px;
+  bottom: 12px;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: #0c403a;
+}
+
+@media (max-width: 560px) {
+  .cad-viewport__top {
+    padding: 10px 12px;
+  }
+
+  .cad-viewport__btn {
+    padding: 7px 11px;
+    font-size: 11px;
+  }
+
+  .cad-viewport__hint {
+    display: none;
+  }
+}
