@@ -39,6 +39,8 @@ Ready-made assets and libraries used in this project:
 
 ## AI declaration
 
-AI (Freebuff) wrote the website code: the components, the styles, the 3D setup, the README and the deploy workflow. That is about 95% of the project's own code (about 1,300 lines in `src`).
+About 95% of the project's code is AI-made. AI (Freebuff) wrote the website code: the components, the styles, the 3D setup, the README and the deploy workflow.
 
-The human author wrote all the text on the site, chose the design and colours, gave feedback on each change, picked the ready-made assets and made the three CAD models. The libraries and assets listed under Credits were not written by AI for this project.
+The other 5% is premade code and assets from other people and projects (see Credits).
+
+The human author wrote all the text on the site, chose the design and colours, gave feedback on each change, picked the premade assets and made the three CAD models.
