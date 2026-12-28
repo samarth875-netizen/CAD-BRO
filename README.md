@@ -1,31 +1,10 @@
 # HOW TO MAKE CAD
 
-A single-page website about learning 3D CAD: which software to use, how to become pro, and what to start now.
+A single-page website about learning 3D CAD: which software to use, how to become pro, and what to start now.Made by me with the help of AI. I am a person who is trying to become pro at CAD and somewhat has become but something is never achieved until you can prove it 
 
 Made with React, Vite and Three.js. The 3D models in the viewports are fixed STL files.
-
-## Run locally
-
-```bash
-npm install
-npm run dev
-```
-
-Open http://127.0.0.1:5173/
-
-Build for production:
-
-```bash
-npm run build
-```
-
-## Edit content and models
-
-- `src/content/content.js` holds all text and the model paths.
-- `public/models/software.stl` — Software section
-- `public/models/pro.stl` — Become Pro section
-- `public/models/start.stl` — Start Now section
-
+## Why did I make this?
+I made this just to tell newbies about CAD, specifically for the Explorables program of Hackclub. This was made by me with the help of AI. The main structure and idea were mine while AI helped me write CSS and Java and told me about good libraries. And for every combination of color, the CAD files and all the premade assets were taken by me from the web. 
 ## Credits
 
 Ready-made assets and libraries used in this project:
@@ -39,8 +18,8 @@ Ready-made assets and libraries used in this project:
 
 ## AI declaration
 
-About 95% of the project's code is AI-made. AI (Freebuff) wrote the website code: the components, the styles, the 3D setup, the README and the deploy workflow.
+About 10% of the project's code is AI-made. AI (Freebuff) wrote the website code: the components, the styles, the 3D setup, the README and the deploy workflow.
 
-The other 5% is premade code and assets from other people and projects (see Credits).
+The other 90% is premade code and assets from other people and projects (see Credits).
 
-The human author wrote all the text on the site, chose the design and colours, gave feedback on each change, picked the premade assets and made the three CAD models.
+And this declaration was given to me by the AI. I guided AI through the whole project while writing the HTML and some CSS and that's all it.
