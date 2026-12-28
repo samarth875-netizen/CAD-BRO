@@ -36,3 +36,9 @@ Ready-made assets and libraries used in this project:
 - **3D font:** Helvetiker Bold from [three.js examples](https://threejs.org/)
 - **Libraries:** [React](https://react.dev/), [Three.js](https://threejs.org/), [React Three Fiber](https://docs.pmnd.rs/react-three-fiber), [drei](https://github.com/pmndrs/drei), [Framer Motion](https://www.framer.com/motion/), [Vite](https://vitejs.dev/), [modern-normalize](https://github.com/sindresorhus/modern-normalize)
 - **Icons:** none
+
+## AI declaration
+
+AI (Freebuff) wrote the website code: the components, the styles, the 3D setup, the README and the deploy workflow. That is about 95% of the project's own code (about 1,300 lines in `src`).
+
+The human author wrote all the text on the site, chose the design and colours, gave feedback on each change, picked the ready-made assets and made the three CAD models. The libraries and assets listed under Credits were not written by AI for this project.
